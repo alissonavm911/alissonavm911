@@ -1,16 +1,16 @@
-![Texto Alternativo](Alisson%20Moreira.png)
+![Texto Alternativo](Software%20Developer.png)
 
 
 # Hi 👋, I'm Alisson Moreira
 
-🚀 **Junior Backend Developer | .NET**  
+🚀 **Software Developer | .NET**  
 🇧🇷 Brazil
 
-I’m a ***Junior Backend Developer** focused on building **APIs**, **backend services**, and **web applications**.
+I’m a **Software Developer** focused on building **web applications**, **backend services**, and **end-to-end software solutions**.
 
-I work mainly with **.NET**, developing **REST APIs**, **authentication systems**, **database integrations**, and **backend solutions** while continuously improving my **code quality**, **security**, **software architecture**, and **problem-solving skills**.
+I work mainly with **.NET**, developing **scalable applications**, **REST APIs**, **authentication systems**, and **database integrations**, while continuously improving my **code quality**, **security**, **software architecture**, and **problem-solving skills**.
 
-My goal is to grow into a **Senior Software Engineer**, constantly learning, building **real-world projects**, and improving my skills throughout the journey.
+My goal is to grow into an **AI-Native Software Architect**, constantly learning, building **real-world software**, and evolving my skills throughout the journey.
 
 ---
 
@@ -30,20 +30,20 @@ My goal is to grow into a **Senior Software Engineer**, constantly learning, bui
 
 ## 🧠 What I do
 
--   🔧 Backend development & REST APIs
+-   💻 Full-cycle software development & web applications
 -   🗄️ Databases & data management
--   🔐 Authentication & API security
+-   🔐 Application security & authentication
 -   🧩 Clean code & software architecture
--   ⚙️ Backend systems & business logic
--   🔗 API integrations & automation
+-   ⚙️ Scalable systems & business logic
+-   🔗 System integrations & workflow automation
 -   📚 Continuous learning & software engineering
--   🎯 Growing toward Senior Software Engineer
+-   🎯 Growing toward AI-Native Software Architect
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Backend
+### Development
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet)
@@ -54,6 +54,8 @@ My goal is to grow into a **Senior Software Engineer**, constantly learning, bui
 ### DevOps & Tools
 
 ![Docker](https://img.shields.io/badge/Docker-069?style=for-the-badge&logo=docker)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
 ![n8n](https://img.shields.io/badge/n8n-001000?style=for-the-badge&logo=n8n)
 ![Git](https://img.shields.io/badge/Git-ffffff?style=for-the-badge&logo=git)
@@ -70,4 +72,4 @@ My goal is to grow into a **Senior Software Engineer**, constantly learning, bui
 
 🤝 Always open to learning, collaborating, and building cool projects.
 
-🎯 Working towards becoming a Senior Software Engineer.
+🎯 Working towards becoming an AI-Native Software Architect.
